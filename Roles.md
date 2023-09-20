@@ -1,4 +1,4 @@
-### The project has three roles:
+**The project has three roles:**
 
 1. Users. They're people, who wants to have consultations with some doctors. They can:
     * Create an appointment. It includes filling data, choosing date and doctor.
